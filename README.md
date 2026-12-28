@@ -1,4 +1,4 @@
-# Dan Media guides
+# Dan Media
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dan Media guides is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://danmedia.co.il/
+Dan Media is a Shopify Select Partner agency based in Israel, specializing in building and migrating e‑commerce stores to Shopify. They offer end‑to‑end services including design, development, data migration from platforms like WooCommerce and Magento, SEO preservation, and ongoing support. With over 150 launched stores, Dan Media helps businesses create high‑performing online shops without downtime, leveraging Shopify’s ecosystem to drive sales and growth.
+
+**Areas:** Shopify · E-commerce · Israel · Agency · Select Partner
+
+## Dan Media on APIs.io
+
+Everything profiled for Dan Media is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/danmedia-co-il/](https://apis.io/providers/danmedia-co-il/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Dan Media Agency API](https://apis.io/apis/danmedia-co-il/danmedia-co-il-agency-api/) — Services, prices and client work.
+- [Dan Media Content API](https://apis.io/apis/danmedia-co-il/danmedia-co-il-content-api/) — Search and read the website and its Shopify guides.
+- [Dan Media Inquiries API](https://apis.io/apis/danmedia-co-il/danmedia-co-il-inquiries-api/) — Send a project inquiry to Dan Media.
+- [Dan Media Jobs API](https://apis.io/apis/danmedia-co-il/danmedia-co-il-jobs-api/) — Asynchronous job status.
+- [Dan Media Meta API](https://apis.io/apis/danmedia-co-il/danmedia-co-il-meta-api/) — About the API.
+- [Dan Media NL Web API](https://apis.io/apis/danmedia-co-il/danmedia-co-il-nlweb-api/) — Natural-language queries (NLWeb protocol).
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Dan Media Agentic Access](https://apis.io/agentic-access/danmedia-co-il/danmedia-co-il-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Job](https://apis.io/schemas/danmedia-co-il/danmedia-co-il-job/)
+- [NlwebResponse](https://apis.io/schemas/danmedia-co-il/danmedia-co-il-nlweb-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Danmedia Co Il Context](https://apis.io/jsonld/danmedia-co-il/danmedia-co-il-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Dan Media API Rules](https://apis.io/rules/danmedia-co-il/danmedia-co-il-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Dan Media Authentication](https://apis.io/security/danmedia-co-il/danmedia-co-il-authentication/)
+- [Dan Media Domain Security](https://apis.io/security/danmedia-co-il/danmedia-co-il-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Dan Media Scopes](https://apis.io/scopes/danmedia-co-il/danmedia-co-il-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Dan Media Plans Pricing](https://apis.io/plans/danmedia-co-il/danmedia-co-il-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://danmedia.co.il/)
+- [Documentation](https://danmedia.co.il/llms.txt)
+- [API reference](https://danmedia.co.il/openapi.json)
+- [Pricing](https://danmedia.co.il/pricing)
+- [Blog](https://danmedia.co.il/blog)
+- [Privacy policy](https://danmedia.co.il/privacy)
+
+## API Evangelist rating
+
+**Kin Score 53.9** — developing · rubric 0.43.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 65.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 59.8 |
+| Access clarity | 32.3 |
+
+**Agent readiness 70.3** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | full |
+
+**Regulatory alignment 25.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/danmedia-co-il/](https://apis.io/providers/danmedia-co-il/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Dan Media: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/danmedia-co-il/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
